@@ -45,7 +45,7 @@ export default function Sidebar({}: SidebarProps) {
         <button
           type="button"
           onClick={handleExitClick}
-          className="flex items-center gap-2 p-6 mt-auto mx-auto"
+          className="flex items-center gap-2 p-6 mt-auto mx-auto cursor-pointer"
         >
           <Image
             width={18}
